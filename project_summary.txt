@@ -1,0 +1,95 @@
+PROJECT SUMMARY
+
+PROJECT TITLE
+
+SSH-Based Honeypot for Attacker Behaviour Monitoring and Log Analysis Using Cowrie
+
+
+PROJECT OBJECTIVE
+
+To develop an SSH-based honeypot using Cowrie to monitor and record login attempts, user activities, source IP addresses and commands entered by users.
+
+To analyze the collected honeypot logs using Python and identify login patterns and recorded user activities.
+
+
+TOOLS AND TECHNOLOGIES USED
+
+1. Ubuntu Server - Operating System used to host the honeypot.
+2. Kali Linux - Used as a testing machine.
+3. Cowrie - SSH honeypot software.
+4. Python - Used for automated log analysis.
+5. JSON - Format used to store Cowrie logs.
+6. VMware Workstation - Used to run Virtual machines.
+7. Linux Terminal - Used in both Ubuntu and Kali Linux to execute commands. 
+
+
+PROJECT DESCRIPTION
+
+This project involves developing an SSH-based honeypot using Cowrie to simulate a Linux server and monitor login attempts and user activities.
+
+The honeypot is hosted on Ubuntu server, while Kali Linux is used as a testing machine to establish SSH connections and perform login tests.
+
+Cowrie records login attempts, source IP addresses, commands entered and session activities in JSON log files. Python is used to analyse these logs and  
+generate useful information such as login counts, command frequency and source IP adrresses.
+
+
+WORKING PROCESS
+
+1. Ubuntu Server is used to host the Cowrie honeypot.
+
+2. Kali Linux is used as a testing machine to connect to the honeypot through SSH.
+
+3. Cowrie simulates a Linux environment and records login attempts and user activities.
+
+4. The collected activities are stored in JSON log files.
+
+5. Python is used to to analyse the logs and identify command frequency, login attempts and source IP addresses. 
+
+
+IMPLEMENTATION
+
+1. Installed Ubuntu Server in VMware Workstation.
+
+2. Installed the requires Python packages and dependencies.
+
+3. Created a Python virtual environment and installed Cowrie.
+
+4. Initialized and started the Cowrie honeypot.
+
+5. Connected to the honeypot from Kali Linux using SSH on port 2222.
+
+6. Performed test login attempts and executed commands in the simulated Linux environment.
+
+7. Collected login and session activity in Cowrie JSON log files.
+
+8. Developed a Python script to analyse the collected logs.
+
+
+RESULTS AND OUTCOME
+
+The Cowrie honeypot successfully recorded both successful and failed login attempts during testing.
+
+It captured the source IP addresses, commands entered, SSH connection events and session activities.
+
+The Python script successfully analysed the JSON logs and displayed command frequency, unique IP addresses, successful logins, failed logins and session
+counts.
+
+The project demonstrates how a honeypot can be used to observe user interactions and analyse recorded activities.
+
+
+CONCLUSION
+
+This project provided practical experience in deploying an SSH honeypot using Cowrie and monitoring user activities.
+
+It helped in understanding SSH-based attacks, login monitoring, command logging and Python-based log analysis.
+
+The project demonstrates the basic use of honeypot technology for cybersecurity monitoring and investigation.
+
+
+FUTURE SCOPE
+
+The project can be extended by adding real-time alerts for login attempts and suspicious activities.
+
+A web-based dashboard can be devloped to display login statistics, source IP addresses and frequently entered commands.
+
+The honeypot can also be enhanced with advanced log analysis and visualisation techniques to improve security monitoring.

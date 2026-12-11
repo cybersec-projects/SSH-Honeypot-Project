@@ -1,0 +1,30 @@
+Command Frequency:
+whoami : 1 times
+Total Unique Commands: 8
+ls : 1 times
+Total Unique Commands: 8
+pwd : 1 times
+Total Unique Commands: 8
+id : 1 times
+Total Unique Commands: 8
+date : 1 times
+Total Unique Commands: 8
+ps : 1 times
+Total Unique Commands: 8
+uname -a : 1 times
+Total Unique Commands: 8
+exit : 2 times
+Total Unique Commands: 8
+Successful logins: 4
+Failed logins: 1
+Source IP Address:
+192.168.200.129
+Total unique IPaddresses: 15
+Total SSH connections: 5
+Total closed sessions: 5
+Failed login source IPs:
+192.168.200.129
+Total IPs with failed logins: 1
+Successful login  source IPs:
+192.168.200.129
+Total IPs with successful logins: 1
